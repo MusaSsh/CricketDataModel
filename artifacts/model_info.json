@@ -1,0 +1,182 @@
+{
+ "trained_at": "2026-12-09T09:46:04+00:00",
+ "data": {
+  "matches": 2471,
+  "first": "2002-06-27",
+  "last": "2026-10-25",
+  "teams": 24
+ },
+ "split": {
+  "train": [
+   "2005-01-01",
+   "2022-01-01"
+  ],
+  "validate": [
+   "2022-01-01",
+   "2024-01-01"
+  ],
+  "test": [
+   "2024-01-01",
+   "2026-10-25"
+  ],
+  "sizes": {
+   "train": 1667,
+   "validate": 328,
+   "test": 285
+  }
+ },
+ "elo_params": {
+  "k": 20,
+  "home_adv": 80,
+  "start_full": 1500.0,
+  "start_assoc": 1000,
+  "form_alpha": 0.15,
+  "cond_prior": 15.0,
+  "h2h_prior": 8.0
+ },
+ "features": [
+  "elo_diff",
+  "home",
+  "form_diff",
+  "win10_diff",
+  "cond_diff",
+  "h2h_diff",
+  "exp_diff"
+ ],
+ "chosen_model": "logistic",
+ "metrics": {
+  "elo_only": {
+   "validate": {
+    "n": 328,
+    "log_loss": 0.5936,
+    "brier": 0.2041,
+    "accuracy": 0.6921,
+    "auc": 0.7437
+   },
+   "test": {
+    "n": 285,
+    "log_loss": 0.6545,
+    "brier": 0.2318,
+    "accuracy": 0.614,
+    "auc": 0.6567
+   }
+  },
+  "logistic": {
+   "validate": {
+    "n": 328,
+    "log_loss": 0.5894,
+    "brier": 0.2024,
+    "accuracy": 0.6951,
+    "auc": 0.749
+   },
+   "test": {
+    "n": 285,
+    "log_loss": 0.6528,
+    "brier": 0.2309,
+    "accuracy": 0.6035,
+    "auc": 0.658
+   }
+  },
+  "gradient_boosting": {
+   "validate": {
+    "n": 328,
+    "log_loss": 0.613,
+    "brier": 0.2119,
+    "accuracy": 0.6768,
+    "auc": 0.7235
+   },
+   "test": {
+    "n": 285,
+    "log_loss": 0.6602,
+    "brier": 0.2338,
+    "accuracy": 0.6211,
+    "auc": 0.646
+   }
+  },
+  "blend_50_50": {
+   "validate": {
+    "n": 328,
+    "log_loss": 0.5987,
+    "brier": 0.2061,
+    "accuracy": 0.6951,
+    "auc": 0.7379
+   },
+   "test": {
+    "n": 285,
+    "log_loss": 0.6544,
+    "brier": 0.2316,
+    "accuracy": 0.6246,
+    "auc": 0.6538
+   }
+  },
+  "blend_70_30": {
+   "validate": {
+    "n": 328,
+    "log_loss": 0.5944,
+    "brier": 0.2044,
+    "accuracy": 0.6921,
+    "auc": 0.7441
+   },
+   "test": {
+    "n": 285,
+    "log_loss": 0.6533,
+    "brier": 0.2312,
+    "accuracy": 0.6211,
+    "auc": 0.6568
+   }
+  }
+ },
+ "test_calibration": [
+  {
+   "bin": "50-60%",
+   "n": 103,
+   "predicted": 0.548,
+   "actual": 0.515
+  },
+  {
+   "bin": "60-70%",
+   "n": 88,
+   "predicted": 0.649,
+   "actual": 0.602
+  },
+  {
+   "bin": "70-80%",
+   "n": 67,
+   "predicted": 0.745,
+   "actual": 0.627
+  },
+  {
+   "bin": "80-90%",
+   "n": 18,
+   "predicted": 0.85,
+   "actual": 0.889
+  },
+  {
+   "bin": "90-100%",
+   "n": 9,
+   "predicted": 0.916,
+   "actual": 0.889
+  }
+ ],
+ "logistic_coefficients": {
+  "elo_diff": 1.0099,
+  "home": 0.4186,
+  "form_diff": 0.107,
+  "win10_diff": -0.1231,
+  "cond_diff": 0.0037,
+  "h2h_diff": 0.0298,
+  "exp_diff": 0.1028
+ },
+ "afghanistan": {
+  "elo": 1479.2,
+  "icc_rating": 93.0,
+  "fit": {
+   "intercept": 801.89,
+   "slope": 7.283,
+   "r2": 0.978,
+   "resid_sd": 38.7,
+   "teams": 19
+  }
+ },
+ "strength_drift_sd": 51.6
+}

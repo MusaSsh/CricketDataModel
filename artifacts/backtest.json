@@ -1,0 +1,114 @@
+{
+ "2011": {
+  "actual_winner": "India",
+  "winner_probability": 0.256,
+  "winner_rank": 2,
+  "uniform_baseline": 0.071,
+  "top5": [
+   [
+    "Australia",
+    0.262
+   ],
+   [
+    "India",
+    0.256
+   ],
+   [
+    "Sri Lanka",
+    0.205
+   ],
+   [
+    "South Africa",
+    0.124
+   ],
+   [
+    "Pakistan",
+    0.065
+   ]
+  ]
+ },
+ "2015": {
+  "actual_winner": "Australia",
+  "winner_probability": 0.385,
+  "winner_rank": 1,
+  "uniform_baseline": 0.071,
+  "top5": [
+   [
+    "Australia",
+    0.385
+   ],
+   [
+    "South Africa",
+    0.141
+   ],
+   [
+    "India",
+    0.124
+   ],
+   [
+    "New Zealand",
+    0.112
+   ],
+   [
+    "Sri Lanka",
+    0.093
+   ]
+  ]
+ },
+ "2019": {
+  "actual_winner": "England",
+  "winner_probability": 0.435,
+  "winner_rank": 1,
+  "uniform_baseline": 0.1,
+  "top5": [
+   [
+    "England",
+    0.435
+   ],
+   [
+    "India",
+    0.195
+   ],
+   [
+    "Australia",
+    0.161
+   ],
+   [
+    "South Africa",
+    0.102
+   ],
+   [
+    "New Zealand",
+    0.076
+   ]
+  ]
+ },
+ "2023": {
+  "actual_winner": "Australia",
+  "winner_probability": 0.194,
+  "winner_rank": 2,
+  "uniform_baseline": 0.1,
+  "top5": [
+   [
+    "India",
+    0.388
+   ],
+   [
+    "Australia",
+    0.194
+   ],
+   [
+    "New Zealand",
+    0.133
+   ],
+   [
+    "England",
+    0.125
+   ],
+   [
+    "South Africa",
+    0.088
+   ]
+  ]
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "base": [
+  [
+   "South Africa",
+   0.2533
+  ],
+  [
+   "India",
+   0.1887
+  ],
+  [
+   "New Zealand",
+   0.1613
+  ],
+  [
+   "Australia",
+   0.1491
+  ],
+  [
+   "Pakistan",
+   0.1113
+  ],
+  [
+   "Sri Lanka",
+   0.0461
+  ],
+  [
+   "England",
+   0.0394
+  ],
+  [
+   "Afghanistan",
+   0.0296
+  ]
+ ],
+ "neutral_venues": [
+  [
+   "India",
+   0.2217
+  ],
+  [
+   "New Zealand",
+   0.1891
+  ],
+  [
+   "Australia",
+   0.1722
+  ],
+  [
+   "Pakistan",
+   0.1275
+  ],
+  [
+   "South Africa",
+   0.1198
+  ],
+  [
+   "Sri Lanka",
+   0.0571
+  ],
+  [
+   "England",
+   0.0473
+  ],
+  [
+   "Afghanistan",
+   0.0377
+  ]
+ ],
+ "no_strength_drift": [
+  [
+   "South Africa",
+   0.2718
+  ],
+  [
+   "India",
+   0.1962
+  ],
+  [
+   "New Zealand",
+   0.1599
+  ],
+  [
+   "Australia",
+   0.1475
+  ],
+  [
+   "Pakistan",
+   0.1074
+  ],
+  [
+   "Sri Lanka",
+   0.0404
+  ],
+  [
+   "England",
+   0.0374
+  ],
+  [
+   "Afghanistan",
+   0.0222
+  ]
+ ],
+ "sa_seed_spread": [
+  0.2645,
+  0.2592,
+  0.2583,
+  0.257,
+  0.261
+ ]
+}

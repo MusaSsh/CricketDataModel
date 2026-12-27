@@ -1,0 +1,6 @@
+fastapi>=0.115
+pydantic>=2.7
+numpy>=2.0
+pandas>=2.2
+scikit-learn==1.9.1  # artifacts were trained with this version; run `python -m ml.train` if you change it
+joblib>=1.4
